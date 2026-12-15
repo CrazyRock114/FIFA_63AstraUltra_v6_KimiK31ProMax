@@ -1,4 +1,6 @@
 .git
+.vercel/
+.env*
 baseline/
 tools/
 commentary/
