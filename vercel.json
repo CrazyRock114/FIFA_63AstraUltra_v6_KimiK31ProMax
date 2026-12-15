@@ -1,9 +1,9 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "destination": "/FIFA_63AstraUltra_v6.html" },
-    { "source": "/play", "destination": "/FIFA_63AstraUltra_v6.html" },
-    { "source": "/voice-library", "destination": "/voice-library.html" },
-    { "source": "/opus-test", "destination": "/opus-test.html" }
+    { "source": "/", "destination": "/FIFA_63AstraUltra_v6" },
+    { "source": "/play", "destination": "/FIFA_63AstraUltra_v6" },
+    { "source": "/voice-library", "destination": "/voice-library" },
+    { "source": "/opus-test", "destination": "/opus-test" }
   ]
 }
