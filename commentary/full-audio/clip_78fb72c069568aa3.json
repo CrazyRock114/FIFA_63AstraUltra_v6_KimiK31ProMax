@@ -1,0 +1,8 @@
+{
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+15%",
+  "pitch": "+0Hz",
+  "rawDurationMs": 1512,
+  "sourceTrimStartMs": 155,
+  "sourceTrimEndMs": 727
+}

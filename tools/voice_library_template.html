@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06141e">
+<title>Striker 26 · 全文案解说试听</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./FIFA_63AstraUltra_v6.html" aria-label="返回足球游戏">STRIKER 26</a>
+  <div class="eyebrow">VOICE LIBRARY / 全文案解说库</div>
+  <h1>每一个字，<em>都能试听。</em></h1>
+  <p>正式比赛中文：云健 · 体育 +15%。英文保留原版。全部音频已内嵌，本页可直接离线使用。</p>
+</header>
+<main>
+  <section class="filters" aria-label="筛选解说文案">
+    <label class="search">搜索文案<input id="query" type="search" placeholder="球员、文案、事件键或 clip ID" autocomplete="off"></label>
+    <label>语言<select id="lang"><option value="">全部语言</option><option value="zh">中文</option><option value="en">English</option></select></label>
+    <label>事件键<select id="event"><option value="">全部事件</option></select></label>
+    <div class="actions">
+      <button id="playPage" class="primary" type="button">连播当前页</button>
+      <button id="stop" type="button">停止</button>
+      <button id="export" type="button">导出筛选清单</button>
+    </div>
+  </section>
+  <section class="summary">
+    <span id="count"></span>
+    <label>每页<select id="perPage"><option>25</option><option>50</option><option>100</option></select></label>
+  </section>
+  <div id="status" class="status" role="status">选择任意文案开始试听</div>
+  <section id="list" class="list" aria-label="解说文案列表"></section>
+  <nav class="pagination" aria-label="试听分页">
+    <button id="prev" type="button">上一页</button>
+    <span id="page"></span>
+    <button id="next" type="button">下一页</button>
+  </nav>
+</main>
+<footer>文本、语音、事件键和时长来自正式游戏清单。导出内容不包含音频，便于后续编辑与重新生成。</footer>
+<script id="voice-data" type="application/json">__DATA__</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

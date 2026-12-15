@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 3,
+  "note": "已选定云健体育声线，语速提高 8%，音高不变；完整句一次合成，首尾静音已裁切，全部音频内嵌后可离线播放。",
+  "samples": [
+    {
+      "id": "regular",
+      "title": "常规开场",
+      "key": "preview",
+      "text": "比赛开始了。十号拿球，转身送到边路，队友已经快速跟上。",
+      "currentText": "十号拿球。哎，这一脚给得好！边路已经上来了！",
+      "variants": [
+        {
+          "id": "sample_regular_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "比赛开始了。十号拿球，转身送到边路，队友已经快速跟上。",
+          "synthesisText": "比赛开始了。十号拿球，转身送到边路，队友已经快速跟上。",
+          "textHash": "8871ae08c42ceea837e6391b7656d7a9f5563511bb0425678776b8421ff21db9",
+          "audioKey": "regular-yunjian",
+          "audioHash": "4748b1f02df70a6ba2fe56f1917a92b900ca325e5d3f05bfed3e0cd7f34044e4",
+          "audio": "audio/regular-yunjian.mp3",
+          "durationMs": 4992,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 789,
+          "rawDurationMs": 5904
+        }
+      ]
+    },
+    {
+      "id": "winner",
+      "title": "绝杀",
+      "key": "previewGoal",
+      "text": "球进了！第九十分钟，二比一！这可能就是决定胜负的进球！",
+      "currentText": "进啦！九十分钟，二比一！这球可能就是绝杀呀！",
+      "variants": [
+        {
+          "id": "sample_winner_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "球进了！第九十分钟，二比一！这可能就是决定胜负的进球！",
+          "synthesisText": "球进了！第九十分钟，二比一！这可能就是决定胜负的进球！",
+          "textHash": "a5bb93d0f8804fd43e724fa04f17bee9873a00354884649fddaa1dfcf92e9db9",
+          "audioKey": "winner-yunjian",
+          "audioHash": "05e372874f4a83bde0ea3221de8227a12f6bf7a6f010e35a16d413015f94fc30",
+          "audio": "audio/winner-yunjian.mp3",
+          "durationMs": 5688,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 125,
+          "trimEndMs": 757,
+          "rawDurationMs": 6552
+        }
+      ]
+    },
+    {
+      "id": "equalizer",
+      "title": "扳平",
+      "key": "previewLevel",
+      "text": "球进了！二比二！第九十分钟，他们顽强地扳平了比分！",
+      "currentText": "球进啦！二比二！九十分钟，硬是把比分给扳平了！",
+      "variants": [
+        {
+          "id": "sample_equalizer_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "球进了！二比二！第九十分钟，他们顽强地扳平了比分！",
+          "synthesisText": "球进了！二比二！第九十分钟，他们顽强地扳平了比分！",
+          "textHash": "ad397d6c3442876a907a22d6b1c11223a86ce66a09300584db72af44ab1b1f33",
+          "audioKey": "equalizer-yunjian",
+          "audioHash": "a06ecc2ea5d0a8c6cb903ec9049720be554a849ad1a2083f5ef9bb74c13d72b5",
+          "audio": "audio/equalizer-yunjian.mp3",
+          "durationMs": 5064,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 125,
+          "trimEndMs": 739,
+          "rawDurationMs": 5904
+        }
+      ]
+    },
+    {
+      "id": "penalty",
+      "title": "点球",
+      "key": "previewPK",
+      "text": "扑出来了！门将挡住了最后一个点球，比赛结束，他们赢得了冠军！",
+      "currentText": "扑出来啦！比赛结束！门将立功了！",
+      "variants": [
+        {
+          "id": "sample_penalty_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "扑出来了！门将挡住了最后一个点球，比赛结束，他们赢得了冠军！",
+          "synthesisText": "扑出来了！门将挡住了最后一个点球，比赛结束，他们赢得了冠军！",
+          "textHash": "63ae52b8a4146317a490783b21f7f0ca23164a6c55264589fc80d9dc9d98b117",
+          "audioKey": "penalty-yunjian",
+          "audioHash": "1c241cb2ae28ca14dae2f00b61b03b0502df472b54c603040ee871c01e19da87",
+          "audio": "audio/penalty-yunjian.mp3",
+          "durationMs": 5448,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 761,
+          "rawDurationMs": 6336
+        }
+      ]
+    },
+    {
+      "id": "name-viana",
+      "title": "人名 · 维亚纳",
+      "currentText": "维亚纳！",
+      "text": "这个进球属于维亚纳！他抢到落点，头球破门。",
+      "variants": [
+        {
+          "id": "sample_name-viana_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "这个进球属于维亚纳！他抢到落点，头球破门。",
+          "synthesisText": "这个进球属于维亚纳！他抢到落点，头球破门。",
+          "textHash": "b9ea6b82f20c41bc4bd3fa97f7ed052d9e6e0040d5a774ec1bc588d06f4305a1",
+          "audioKey": "name-viana-yunjian",
+          "audioHash": "79a1684bcab121ceda0cd6e56dfd33da2206c79de38698c25d5119f8d8e38684",
+          "audio": "audio/name-viana-yunjian.mp3",
+          "durationMs": 4104,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 743,
+          "rawDurationMs": 4968
+        }
+      ]
+    },
+    {
+      "id": "name-vinicius",
+      "title": "人名 · 维尼修斯",
+      "currentText": "维尼修斯！",
+      "text": "维尼修斯从左路启动，连续摆脱以后送出传中。",
+      "variants": [
+        {
+          "id": "sample_name-vinicius_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "维尼修斯从左路启动，连续摆脱以后送出传中。",
+          "synthesisText": "维尼修斯从左路启动，连续摆脱以后送出传中。",
+          "textHash": "19460c85816d75ce049e813e13440feb27bf822eb79208acec4f2f52f62113bb",
+          "audioKey": "name-vinicius-yunjian",
+          "audioHash": "4987caec267c4d2a4a8f5236ee0eab346ad4e225506cb2bbfb70d2a9a138f5a8",
+          "audio": "audio/name-vinicius-yunjian.mp3",
+          "durationMs": 3792,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 741,
+          "rawDurationMs": 4656
+        }
+      ]
+    },
+    {
+      "id": "name-qubo",
+      "title": "人名 · 曲波",
+      "currentText": "曲波！",
+      "text": "曲波高速前插，甩开了后卫，形成单刀！",
+      "variants": [
+        {
+          "id": "sample_name-qubo_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "曲波高速前插，甩开了后卫，形成单刀！",
+          "synthesisText": "曲波高速前插，甩开了后卫，形成单刀！",
+          "textHash": "f366547bb90e32ea9629cba9baf000da3bfed2c4c77b933add92797f35c14f10",
+          "audioKey": "name-qubo-yunjian",
+          "audioHash": "58abf46503a7d5b44571f54fa85c034222927bb5ac5b2f05bd63e18ff22bd4ca",
+          "audio": "audio/name-qubo-yunjian.mp3",
+          "durationMs": 3288,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 751,
+          "rawDurationMs": 4176
+        }
+      ]
+    },
+    {
+      "id": "name-davi",
+      "title": "人名 · 达维",
+      "currentText": "达维！",
+      "text": "进球的是达维！他冷静地把球送进了球门。",
+      "variants": [
+        {
+          "id": "sample_name-davi_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "进球的是达维！他冷静地把球送进了球门。",
+          "synthesisText": "进球的是达维！他冷静地把球送进了球门。",
+          "textHash": "6f60ef2db5ab75d7d17385c61e8cbfdbb2e2f578bc42d2a76c8d84e675ee314a",
+          "audioKey": "name-davi-yunjian",
+          "audioHash": "3c38dafd298c7a7aff78520901c75bc805160c93be90af5b4cc3cfe1a686ccb5",
+          "audio": "audio/name-davi-yunjian.mp3",
+          "durationMs": 3552,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 745,
+          "rawDurationMs": 4440
+        }
+      ]
+    },
+    {
+      "id": "goal-result",
+      "title": "连播 · 结果",
+      "currentText": "进了！一个漂亮的头球！一比零！",
+      "currentSegments": [
+        "进了！一个漂亮的头球！",
+        "一比零！"
+      ],
+      "text": "球进了！一次漂亮的头球，场上比分变成一比零。",
+      "variants": [
+        {
+          "id": "sample_goal-result_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "球进了！一次漂亮的头球，场上比分变成一比零。",
+          "synthesisText": "球进了！一次漂亮的头球，场上比分变成一比零。",
+          "textHash": "4853d2e3ed52479c26aa9037f018e8a2459d5e70b095fcf932e44aecdfd03134",
+          "audioKey": "goal-result-yunjian",
+          "audioHash": "ba9cc96d3aae81d08699d00a84fe6bc81ac1628020a0fba6e9c2fa4cef0f6996",
+          "audio": "audio/goal-result-yunjian.mp3",
+          "durationMs": 4464,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 125,
+          "trimEndMs": 777,
+          "rawDurationMs": 5352
+        }
+      ]
+    },
+    {
+      "id": "goal-scorer",
+      "title": "连播 · 人物",
+      "currentText": "七号，把握住了机会！",
+      "text": "进球的是七号迪亚拉，他把握住了这次机会。",
+      "variants": [
+        {
+          "id": "sample_goal-scorer_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "进球的是七号迪亚拉，他把握住了这次机会。",
+          "synthesisText": "进球的是七号迪亚拉，他把握住了这次机会。",
+          "textHash": "b35c401967ef1fff8aa3f947ea079ae654e9c4a9fff02fe68738f185b7422294",
+          "audioKey": "goal-scorer-yunjian",
+          "audioHash": "54762f41de162496cec50a2772fd660a33308d6760ba00bd46051efdad475db0",
+          "audio": "audio/goal-scorer-yunjian.mp3",
+          "durationMs": 3192,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 135,
+          "trimEndMs": 751,
+          "rawDurationMs": 4056
+        }
+      ]
+    },
+    {
+      "id": "goal-analysis",
+      "title": "连播 · 复盘",
+      "currentText": "这个直塞一下子就把防线打穿了。",
+      "text": "这脚直塞时机恰到好处，一下子撕开了对方的防线。",
+      "variants": [
+        {
+          "id": "sample_goal-analysis_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "这脚直塞时机恰到好处，一下子撕开了对方的防线。",
+          "synthesisText": "这脚直塞时机恰到好处，一下子撕开了对方的防线。",
+          "textHash": "b183076f66ba697b708eff3d1dade9c45c112fb47965ff2c6d3f1eb83d859adb",
+          "audioKey": "goal-analysis-yunjian",
+          "audioHash": "0b1b21b7277e067e43b71ed168dce64d500e87e0ebedc91459772e6f0aedc4ea",
+          "audio": "audio/goal-analysis-yunjian.mp3",
+          "durationMs": 3744,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 145,
+          "trimEndMs": 771,
+          "rawDurationMs": 4656
+        }
+      ]
+    },
+    {
+      "id": "midfield",
+      "title": "常规中场",
+      "currentText": "两边都在争这块地方。",
+      "text": "双方在中场展开争夺，都在耐心等待向前的机会。",
+      "variants": [
+        {
+          "id": "sample_midfield_yunjian",
+          "label": "云健 · 体育 +8%",
+          "voice": "zh-CN-YunjianNeural",
+          "personality": "Sports / Passion",
+          "style": "neural-default",
+          "rate": "+8%",
+          "pitch": "+0Hz",
+          "text": "双方在中场展开争夺，都在耐心等待向前的机会。",
+          "synthesisText": "双方在中场展开争夺，都在耐心等待向前的机会。",
+          "textHash": "ca804cd5c11109b971633213aab86d94d6c4caa28936a2ff8896971ac806d78e",
+          "audioKey": "midfield-yunjian",
+          "audioHash": "c0c74a04beb878120c2e7067be22b4c721c0e64e672fde2a2dfd6f71594d4a58",
+          "audio": "audio/midfield-yunjian.mp3",
+          "durationMs": 4032,
+          "codec": "mp3",
+          "sampleRate": 24000,
+          "channels": 1,
+          "bitRate": 48000,
+          "trimStartMs": 135,
+          "trimEndMs": 761,
+          "rawDurationMs": 4896
+        }
+      ]
+    }
+  ]
+}

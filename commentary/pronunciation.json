@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "language": "zh-CN",
+  "candidateVoices": [
+    "zh-CN-YunjianNeural"
+  ],
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "names": [
+    {
+      "display": "维亚纳",
+      "spokenText": "维亚纳",
+      "context": "这个进球属于维亚纳！他抢到落点，头球破门。",
+      "phoneme": null,
+      "verifiedByListening": false,
+      "aliases": []
+    },
+    {
+      "display": "维尼修斯",
+      "spokenText": "维尼修斯",
+      "context": "维尼修斯从左路启动，连续摆脱以后送出传中。",
+      "phoneme": null,
+      "verifiedByListening": false,
+      "aliases": []
+    },
+    {
+      "display": "曲波",
+      "spokenText": "曲波",
+      "context": "曲波高速前插，甩开了后卫，形成单刀！",
+      "phoneme": null,
+      "verifiedByListening": false,
+      "aliases": []
+    },
+    {
+      "display": "达维",
+      "spokenText": "达维",
+      "context": "进球的是达维！他冷静地把球送进了球门。",
+      "phoneme": null,
+      "verifiedByListening": false,
+      "aliases": []
+    }
+  ]
+}
