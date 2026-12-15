@@ -1,0 +1,7 @@
+.DS_Store
+.vercel/
+.voice-tools/
+node_modules/
+dist/
+tools/__pycache__/
+*.log
