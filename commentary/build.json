@@ -3,8 +3,8 @@
   "sourceFile": "baseline/FIFA_63AstraUltra_v6.html.gz",
   "sourceSha256": "c17fd7913093a06342974778105c411c67648dbac0657716dae810a56c6d0c7c",
   "outputFile": "FIFA_63AstraUltra_v6.html",
-  "outputSha256": "ab7909b1907488add9a7c718121174a675a1d714cf6e458cba013e7c0fa60836",
-  "outputBytes": 23952424,
+  "outputSha256": "a80c1889fc577e4f8827a951812b5e11b4814c320976de6f56e1a57ac806f925",
+  "outputBytes": 23952841,
   "manifestSha256": "dd9bdf15c3a1d8469a8af6a4738b11f2f87f0ab905e844a8a8c8b603e35584e3",
   "originalClips": 1640,
   "voiceSchema": 4,
@@ -21,8 +21,8 @@
   "realPlayerRosterSize": 26,
   "keeperFacesBall": true,
   "breakawayBackpassAllowed": false,
-  "version": "6.2.1",
-  "versionCode": 60201,
+  "version": "6.2.2",
+  "versionCode": 60202,
   "versionUpdatedAt": "2026-12-16",
   "gameplayFeatureVersion": 2,
   "featureSet": [
@@ -40,6 +40,10 @@
     "receive-input-buffer",
     "parry-only-highlights",
     "latest-highlight-wins",
-    "corner-goal-kick-branch-isolation"
+    "corner-goal-kick-branch-isolation",
+    "keeper-no-overbody-turn",
+    "clear-highlights-on-goal",
+    "stale-half-highlight-guard",
+    "no-secondary-goal-replay"
   ]
 }
